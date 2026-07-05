@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+
+# Node/Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MLflow/Models
+mlruns/
+trained_models/*.pkl
+trained_models/*.h5
+trained_models/*.joblib
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+backend/app/reports/*
+!backend/app/reports/.gitkeep
+backend/app/trained_models/*
+!backend/app/trained_models/.gitkeep

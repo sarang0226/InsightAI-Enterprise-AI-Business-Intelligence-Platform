@@ -1,0 +1,2 @@
+# Reference root requirements
+-r ../requirements.txt
